@@ -1,0 +1,250 @@
+{"expert": "current_step", "prompt": "What is the action in the video? Format your answer concisely. No extra text output."}
+{"expert": "current_step", "prompt": "Current action?"}
+{"expert": "current_step", "prompt": "What action is happening right now?"}
+{"expert": "current_step", "prompt": "Identify the action currently being performed in the clip."}
+{"expert": "current_step", "prompt": "hey what's the person doing right now"}
+{"expert": "current_step", "prompt": "What step is currently taking place in the footage?"}
+{"expert": "current_step", "prompt": "Tell me the action occurring at this moment in the video."}
+{"expert": "current_step", "prompt": "Which action is being carried out right now? One line only."}
+{"expert": "current_step", "prompt": "What is being done in this clip at the moment?"}
+{"expert": "current_step", "prompt": "Describe the current action. Just the answer, nothing else."}
+{"expert": "current_step", "prompt": "what action is going on in the video rn"}
+{"expert": "current_step", "prompt": "State the action currently visible."}
+{"expert": "current_step", "prompt": "What is the ongoing action in this recording?"}
+{"expert": "current_step", "prompt": "Name the step being performed right now."}
+{"expert": "current_step", "prompt": "What movement is the person making at this instant?"}
+{"expert": "current_step", "prompt": "In this segment, what action is presently underway?"}
+{"expert": "current_step", "prompt": "Action currently shown?"}
+{"expert": "current_step", "prompt": "Could you tell me what action is happening in the video right now?"}
+{"expert": "current_step", "prompt": "What's currently being done here? Keep it short."}
+{"expert": "current_step", "prompt": "Give the action taking place at this point in the clip."}
+{"expert": "current_step", "prompt": "Please identify the step currently in progress."}
+{"expert": "current_step", "prompt": "What is the person doing at this very moment in the footage?"}
+{"expert": "current_step", "prompt": "whats the current step"}
+{"expert": "current_step", "prompt": "What action is occurring right now? Answer concisely."}
+{"expert": "current_step", "prompt": "Report the action presently happening in the video. No extra text."}
+{"expert": "current_step", "prompt": "What do you see being done right now?"}
+{"expert": "current_step", "prompt": "At this moment, what action is shown in the clip?"}
+{"expert": "current_step", "prompt": "Say what action is underway now."}
+{"expert": "current_step", "prompt": "What is the subject doing currently?"}
+{"expert": "current_step", "prompt": "Identify what action is happening in the video at present. Be brief."}
+{"expert": "current_step", "prompt": "what is the acton being performed right now"}
+{"expert": "current_step", "prompt": "The action currently occurring in this footage is what?"}
+{"expert": "current_step", "prompt": "Which step is in progress at the moment?"}
+{"expert": "current_step", "prompt": "What's going on right now in the video? Just name the action."}
+{"expert": "current_step", "prompt": "Presently, what action is being executed?"}
+{"expert": "current_step", "prompt": "Tell me in a few words the action happening now."}
+{"expert": "current_step", "prompt": "Current step in the video?"}
+{"expert": "current_step", "prompt": "What action is currently being performed in this segment?"}
+{"expert": "current_step", "prompt": "Please state the action shown at this moment. Concise answer only."}
+{"expert": "current_step", "prompt": "what's the person doing at the moment"}
+{"expert": "current_step", "prompt": "Name the action underway in the recording."}
+{"expert": "current_step", "prompt": "What action does the video show at this instant?"}
+{"expert": "current_step", "prompt": "Right now, what is the person doing? Short answer."}
+{"expert": "current_step", "prompt": "Give me the step happening at present."}
+{"expert": "current_step", "prompt": "What single action is currently visible in the clip?"}
+{"expert": "current_step", "prompt": "Describe what the person is doing at this moment."}
+{"expert": "current_step", "prompt": "Ongoing action in this footage?"}
+{"expert": "current_step", "prompt": "what action is takin place now"}
+{"expert": "current_step", "prompt": "Identify the movement currently being made. One line."}
+{"expert": "current_step", "prompt": "What action is happening at this exact point in the video?"}
+{"expert": "next_step", "prompt": "What is the next action for the video? Format your answer concisely. No extra text output."}
+{"expert": "next_step", "prompt": "Next action?"}
+{"expert": "next_step", "prompt": "What will the person do next?"}
+{"expert": "next_step", "prompt": "Predict the next step in the video."}
+{"expert": "next_step", "prompt": "What action comes next? One line only."}
+{"expert": "next_step", "prompt": "what happens next"}
+{"expert": "next_step", "prompt": "Tell me the upcoming action in this clip."}
+{"expert": "next_step", "prompt": "What is the immediate upcoming action? Keep the answer short."}
+{"expert": "next_step", "prompt": "Identify the next action to occur in the footage."}
+{"expert": "next_step", "prompt": "What single action will happen next?"}
+{"expert": "next_step", "prompt": "Which step comes right after this one?"}
+{"expert": "next_step", "prompt": "what do you think they'll do next"}
+{"expert": "next_step", "prompt": "Forecast the immediate next action. No extra text."}
+{"expert": "next_step", "prompt": "What is the person about to do?"}
+{"expert": "next_step", "prompt": "Give the next step, concisely."}
+{"expert": "next_step", "prompt": "In this recording, what action follows the current one?"}
+{"expert": "next_step", "prompt": "Upcoming step?"}
+{"expert": "next_step", "prompt": "What will be the next move in the video?"}
+{"expert": "next_step", "prompt": "Please predict the action that comes next."}
+{"expert": "next_step", "prompt": "What action should we expect next in the clip?"}
+{"expert": "next_step", "prompt": "State the next action. Just the answer."}
+{"expert": "next_step", "prompt": "What's the very next thing the person will do?"}
+{"expert": "next_step", "prompt": "whats the next step gonna be"}
+{"expert": "next_step", "prompt": "Name the action immediately following."}
+{"expert": "next_step", "prompt": "What comes after the current action in this segment?"}
+{"expert": "next_step", "prompt": "Anticipate the next step shown in the footage."}
+{"expert": "next_step", "prompt": "What is the subsequent action? Answer in one short line."}
+{"expert": "next_step", "prompt": "Tell me what the person is going to do next."}
+{"expert": "next_step", "prompt": "next move?"}
+{"expert": "next_step", "prompt": "What single step follows next in the video?"}
+{"expert": "next_step", "prompt": "Which action will occur next?"}
+{"expert": "next_step", "prompt": "Predict what is about to happen in the clip."}
+{"expert": "next_step", "prompt": "What is the imminent next action? Be concise."}
+{"expert": "next_step", "prompt": "Say what happens right after this."}
+{"expert": "next_step", "prompt": "What step will the person take next?"}
+{"expert": "next_step", "prompt": "The next action in this footage will be what?"}
+{"expert": "next_step", "prompt": "what will they do next in the vid"}
+{"expert": "next_step", "prompt": "Provide the next expected action, nothing else."}
+{"expert": "next_step", "prompt": "What is likely to happen next? One action only."}
+{"expert": "next_step", "prompt": "Immediately after this, what action occurs?"}
+{"expert": "next_step", "prompt": "Guess the next step in the recording."}
+{"expert": "next_step", "prompt": "What's about to happen next?"}
+{"expert": "next_step", "prompt": "Identify the single upcoming action."}
+{"expert": "next_step", "prompt": "what action follows"}
+{"expert": "next_step", "prompt": "Next up in the video: what action?"}
+{"expert": "next_step", "prompt": "Please state the next step, short and direct."}
+{"expert": "next_step", "prompt": "What move comes next?"}
+{"expert": "next_step", "prompt": "Following the current moment, what one action happens?"}
+{"expert": "next_step", "prompt": "wat is the next action"}
+{"expert": "next_step", "prompt": "Tell me the very next step, no explanation."}
+{"expert": "task", "prompt": "What is the overall activity in the video? Format your answer concisely. No extra text output."}
+{"expert": "task", "prompt": "Overall activity?"}
+{"expert": "task", "prompt": "What task is being performed in this video?"}
+{"expert": "task", "prompt": "What is the person trying to accomplish overall?"}
+{"expert": "task", "prompt": "Summarize the overall goal of the clip in a few words."}
+{"expert": "task", "prompt": "what's the main activity here"}
+{"expert": "task", "prompt": "Identify the overall task shown in the footage."}
+{"expert": "task", "prompt": "What is the general activity taking place? One line only."}
+{"expert": "task", "prompt": "What is this video about, activity-wise?"}
+{"expert": "task", "prompt": "Name the high-level task the person is doing."}
+{"expert": "task", "prompt": "What goal is being pursued in the whole video?"}
+{"expert": "task", "prompt": "whats the overall task"}
+{"expert": "task", "prompt": "What activity does the entire clip show?"}
+{"expert": "task", "prompt": "Tell me the overarching activity. Keep it brief."}
+{"expert": "task", "prompt": "What is the person ultimately doing in this recording?"}
+{"expert": "task", "prompt": "Overall, what is going on in the video? Just the activity name."}
+{"expert": "task", "prompt": "What broader task do these actions belong to?"}
+{"expert": "task", "prompt": "State the overall activity, concisely, no extra words."}
+{"expert": "task", "prompt": "What is the end goal of the person in the footage?"}
+{"expert": "task", "prompt": "Which activity best describes this whole video?"}
+{"expert": "task", "prompt": "what activity is the person doin overall"}
+{"expert": "task", "prompt": "Describe the overall task in a word or two."}
+{"expert": "task", "prompt": "What is being accomplished across the whole clip?"}
+{"expert": "task", "prompt": "The video as a whole shows what activity?"}
+{"expert": "task", "prompt": "Identify the main goal of this segment."}
+{"expert": "task", "prompt": "What overall job is being done here?"}
+{"expert": "task", "prompt": "what is the video about overall"}
+{"expert": "task", "prompt": "Give the name of the overall activity. Nothing else."}
+{"expert": "task", "prompt": "What larger task are all these steps part of?"}
+{"expert": "task", "prompt": "What is the subject working toward in this video?"}
+{"expert": "task", "prompt": "Main task shown?"}
+{"expert": "task", "prompt": "Please state the overall activity depicted."}
+{"expert": "task", "prompt": "What is the big-picture activity in the clip?"}
+{"expert": "task", "prompt": "In general, what is the person doing in this footage?"}
+{"expert": "task", "prompt": "Classify the overall activity of the video."}
+{"expert": "task", "prompt": "what overall activity is happening"}
+{"expert": "task", "prompt": "What is the entire video demonstrating?"}
+{"expert": "task", "prompt": "Name the activity being carried out overall."}
+{"expert": "task", "prompt": "What high-level activity is this? Answer briefly."}
+{"expert": "task", "prompt": "Overall goal of the video?"}
+{"expert": "task", "prompt": "What task is the camera capturing from start to finish?"}
+{"expert": "task", "prompt": "Tell me what the person is trying to do overall, in short."}
+{"expert": "task", "prompt": "What activity is the theme of this recording?"}
+{"expert": "task", "prompt": "whats the overal activity"}
+{"expert": "task", "prompt": "What single activity summarizes the whole video?"}
+{"expert": "task", "prompt": "What are they accomplishing in this clip, overall?"}
+{"expert": "task", "prompt": "Determine the overall activity. Concise answer only."}
+{"expert": "task", "prompt": "What general task does this footage depict?"}
+{"expert": "task", "prompt": "what is being made or done here overall"}
+{"expert": "task", "prompt": "Give me the overall activity in as few words as possible."}
+{"expert": "procedure", "prompt": "What is the next 3 actions for the video? Format your answer concisely, listing each action on a new line with a number prefix. No extra text output."}
+{"expert": "procedure", "prompt": "Next 3 actions?"}
+{"expert": "procedure", "prompt": "List the next three steps in the video."}
+{"expert": "procedure", "prompt": "What are the next 3 things the person will do?"}
+{"expert": "procedure", "prompt": "Predict the upcoming three actions, one per line."}
+{"expert": "procedure", "prompt": "what are the next few steps"}
+{"expert": "procedure", "prompt": "Give the next three actions as a numbered list."}
+{"expert": "procedure", "prompt": "What three actions come next in the clip?"}
+{"expert": "procedure", "prompt": "Forecast the next 3 steps. Number each one."}
+{"expert": "procedure", "prompt": "Tell me the next three moves in the footage."}
+{"expert": "procedure", "prompt": "What are the following three actions? Be concise."}
+{"expert": "procedure", "prompt": "list next 3 actions"}
+{"expert": "procedure", "prompt": "Name the next 3 steps in order."}
+{"expert": "procedure", "prompt": "What sequence of three actions will happen next?"}
+{"expert": "procedure", "prompt": "Predict the next three actions in this recording."}
+{"expert": "procedure", "prompt": "Provide the upcoming 3 steps, numbered, nothing else."}
+{"expert": "procedure", "prompt": "What are the next several actions? Give three."}
+{"expert": "procedure", "prompt": "Which three steps follow next?"}
+{"expert": "procedure", "prompt": "what 3 things happen next"}
+{"expert": "procedure", "prompt": "Enumerate the next three actions in the video."}
+{"expert": "procedure", "prompt": "What will the person do next? List 3 actions."}
+{"expert": "procedure", "prompt": "Give me a short numbered list of the next 3 steps."}
+{"expert": "procedure", "prompt": "What actions come next? Provide the next three in order."}
+{"expert": "procedure", "prompt": "Anticipate the following 3 actions in the clip."}
+{"expert": "procedure", "prompt": "next three steps please"}
+{"expert": "procedure", "prompt": "Outline the next 3 actions, each on its own line."}
+{"expert": "procedure", "prompt": "What are the three upcoming steps in the footage?"}
+{"expert": "procedure", "prompt": "State the next 3 actions in sequence."}
+{"expert": "procedure", "prompt": "What happens next? Give the next three actions."}
+{"expert": "procedure", "prompt": "Predict three consecutive future actions for this video."}
+{"expert": "procedure", "prompt": "what r the next 3 steps"}
+{"expert": "procedure", "prompt": "List, in order, the three actions that follow."}
+{"expert": "procedure", "prompt": "What are the person's next three moves?"}
+{"expert": "procedure", "prompt": "Provide the next three steps concisely, numbered 1 to 3."}
+{"expert": "procedure", "prompt": "Identify the next 3 actions to occur."}
+{"expert": "procedure", "prompt": "Upcoming 3 actions in the video?"}
+{"expert": "procedure", "prompt": "Give the next three actions, briefly."}
+{"expert": "procedure", "prompt": "What steps come next? Name three."}
+{"expert": "procedure", "prompt": "what are the next 3 actions gonna be"}
+{"expert": "procedure", "prompt": "Please forecast the next three steps shown in the recording."}
+{"expert": "procedure", "prompt": "Three next actions, one per line."}
+{"expert": "procedure", "prompt": "What is the order of the next three actions?"}
+{"expert": "procedure", "prompt": "Tell me the next 3 steps the person will take."}
+{"expert": "procedure", "prompt": "Predict the next 3 actions, keep each to a few words."}
+{"expert": "procedure", "prompt": "What are the subsequent three actions in this segment?"}
+{"expert": "procedure", "prompt": "Number the next three steps for me."}
+{"expert": "procedure", "prompt": "what three actions follow the current one"}
+{"expert": "procedure", "prompt": "List the 3 actions expected next. No extra commentary."}
+{"expert": "procedure", "prompt": "Give the upcoming sequence of three steps."}
+{"expert": "procedure", "prompt": "What are the next 3 actions? Answer with a numbered list only."}
+{"expert": "task_procedure", "prompt": "To make a latte, what is the next 3 actions for the video? Format your answer concisely, listing each action on a new line with a number prefix. No extra text output."}
+{"expert": "task_procedure", "prompt": "Given the goal is replacing a bike tire, list the next three actions."}
+{"expert": "task_procedure", "prompt": "The person is installing a ceiling fan — what three actions come next?"}
+{"expert": "task_procedure", "prompt": "To carve a pumpkin, what are the next 3 steps?"}
+{"expert": "task_procedure", "prompt": "For changing a car battery, predict the next three actions, numbered."}
+{"expert": "task_procedure", "prompt": "what are the next 3 steps to assemble a bookshelf"}
+{"expert": "task_procedure", "prompt": "The task is wrapping a gift. What are the next three actions?"}
+{"expert": "task_procedure", "prompt": "To unclog a sink, name the next 3 steps in order."}
+{"expert": "task_procedure", "prompt": "In order to make french toast, what three actions follow next?"}
+{"expert": "task_procedure", "prompt": "They're putting up wallpaper — list the next 3 steps, one per line."}
+{"expert": "task_procedure", "prompt": "To bake chocolate chip cookies, what are the following three actions?"}
+{"expert": "task_procedure", "prompt": "Goal: tie a tie. Give the next three steps."}
+{"expert": "task_procedure", "prompt": "What are the next 3 actions to change a flat tire?"}
+{"expert": "task_procedure", "prompt": "To plant a tomato seedling, what should the next three steps be?"}
+{"expert": "task_procedure", "prompt": "The video shows someone making sushi rolls; predict the next 3 actions."}
+{"expert": "task_procedure", "prompt": "next 3 steps for replacing a door lock?"}
+{"expert": "task_procedure", "prompt": "To iron a shirt, list the upcoming three actions. Number each."}
+{"expert": "task_procedure", "prompt": "For brewing pour-over coffee, what are the next three moves?"}
+{"expert": "task_procedure", "prompt": "To jump-start a car, what 3 actions come next? Be concise."}
+{"expert": "task_procedure", "prompt": "The person wants to hang a picture frame. What are the next three steps?"}
+{"expert": "task_procedure", "prompt": "To groom a dog, enumerate the next 3 actions."}
+{"expert": "task_procedure", "prompt": "Given they are replacing a laptop battery, what three steps follow?"}
+{"expert": "task_procedure", "prompt": "what r the next three actions to make pancakes"}
+{"expert": "task_procedure", "prompt": "To fold a fitted sheet, provide the next 3 steps as a numbered list."}
+{"expert": "task_procedure", "prompt": "The task at hand is installing a smoke detector — next three actions?"}
+{"expert": "task_procedure", "prompt": "To sharpen a kitchen knife, what are the next 3 steps? No extra text."}
+{"expert": "task_procedure", "prompt": "For painting a wall, tell me the next three actions."}
+{"expert": "task_procedure", "prompt": "To make a paper airplane, what three steps come next?"}
+{"expert": "task_procedure", "prompt": "Someone is repotting a houseplant. List the next 3 actions."}
+{"expert": "task_procedure", "prompt": "To replace windshield wipers, what are the following 3 steps?"}
+{"expert": "task_procedure", "prompt": "Aiming to set up a tent, what are the next three actions?"}
+{"expert": "task_procedure", "prompt": "To make guacamole, give the next 3 steps, one per line."}
+{"expert": "task_procedure", "prompt": "The goal is cleaning a fish tank; what are the next three steps?"}
+{"expert": "task_procedure", "prompt": "To install a car seat, predict the next 3 actions."}
+{"expert": "task_procedure", "prompt": "next three steps for knitting a scarf, please"}
+{"expert": "task_procedure", "prompt": "To replace a faucet washer, what actions come next? List three."}
+{"expert": "task_procedure", "prompt": "For making a smoothie, what are the next 3 steps? Short answers only."}
+{"expert": "task_procedure", "prompt": "To polish leather shoes, name the three upcoming actions."}
+{"expert": "task_procedure", "prompt": "They are assembling a PC — what are the next 3 steps?"}
+{"expert": "task_procedure", "prompt": "To make dumplings, list the next three actions in order."}
+{"expert": "task_procedure", "prompt": "For trimming a hedge, what three actions should follow?"}
+{"expert": "task_procedure", "prompt": "To replace a light switch, what are the next 3 actions? Numbered list."}
+{"expert": "task_procedure", "prompt": "The person is frosting a cake. What three steps come next?"}
+{"expert": "task_procedure", "prompt": "To wash a car, what are the next three moves?"}
+{"expert": "task_procedure", "prompt": "In order to restring a guitar, list the next 3 steps."}
+{"expert": "task_procedure", "prompt": "To make an omelet, what are the upcoming three actions?"}
+{"expert": "task_procedure", "prompt": "For laying laminate flooring, give the next 3 steps concisely."}
+{"expert": "task_procedure", "prompt": "To patch a bicycle inner tube, what three actions are next?"}
+{"expert": "task_procedure", "prompt": "sewing on a button — what are the next 3 steps?"}
+{"expert": "task_procedure", "prompt": "To make cold brew coffee, predict the following three actions, numbered 1-3."}

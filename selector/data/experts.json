@@ -1,0 +1,32 @@
+[
+  {
+    "key": "current_step",
+    "name": "Current Step",
+    "description": "Recognize the action currently being performed in the observed video segment; use this route for prompts asking what is happening now or which procedural step is visible.",
+    "canonical_prompt": "What is the action in the video? Format your answer concisely. No extra text output."
+  },
+  {
+    "key": "next_step",
+    "name": "Next Step",
+    "description": "Predict the immediate next action that should follow the observed segment; use this route for short-horizon forecasting prompts asking what comes next.",
+    "canonical_prompt": "What is the next action for the video? Format your answer concisely. No extra text output."
+  },
+  {
+    "key": "task",
+    "name": "Task",
+    "description": "Identify the overall instructional goal or activity category of the video, independent of the current substep; use this route for prompts asking for the complete task being performed.",
+    "canonical_prompt": "What is the overall activity in the video? Format your answer concisely. No extra text output."
+  },
+  {
+    "key": "procedure",
+    "name": "Procedure",
+    "description": "Forecast a sequence of upcoming procedural actions from the current visual state without being given an explicit task goal; use this route for open-ended procedure-continuation prompts.",
+    "canonical_prompt": "What is the next 3 actions for the video? Format your answer concisely, listing each action on a new line with a number prefix. No extra text output."
+  },
+  {
+    "key": "task_procedure",
+    "name": "Task Procedure",
+    "description": "Forecast upcoming procedural actions while conditioning on a provided goal or task name; use this route when the prompt states the target activity and asks for future steps.",
+    "canonical_prompt": "To <TASK>, what is the next 3 actions for the video? Format your answer concisely, listing each action on a new line with a number prefix. No extra text output."
+  }
+]
